@@ -47,6 +47,7 @@ import { CountryPage } from './pages/CountryPage';
 import { BuyPage } from './pages/BuyPage';
 import { SLHomepage } from './pages/SLHomepage';
 import { JapanRentalPage } from './pages/JapanHomepage';
+import { SeahomeRentalPlatformPage } from './pages/SeahomeRentalPlatformPage';
 import { ChatBotButton } from './components/ChatBotButton';
 
 
@@ -94,6 +95,7 @@ function App() {
           <Route index element={<HomePage />} />
           <Route path="home" element={<HomePage />} />
           <Route path="buy" element={<BuyPage />} />
+          <Route path="rental" element={<SeahomeRentalPlatformPage />} />
           <Route path="invest" element={<InvestPage />} />
           <Route path="country/:countryId" element={<CountryPage />} />
           <Route path="sl-homepage" element={<SLHomepage />} />
