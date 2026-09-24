@@ -82,7 +82,7 @@ export function Navbar() {
 
           {/* Desktop Links Matrix */}
           <div className="hidden lg:flex items-center gap-7 text-[13.5px] font-semibold text-slate-700">
-            <Link to="/" className={getLinkClass("/")}>Home</Link>
+            <Link to="/rental" className={getLinkClass("/rental")}>Rental</Link>
             <Link to="/buy" className={getLinkClass("/buy")}>Buy</Link>
             <Link to="/invest" className={getLinkClass("/invest")}>Invest</Link>
             
@@ -262,7 +262,7 @@ export function Navbar() {
         {/* --- Mobile Dropdown Menu Matrix --- */}
         {mobileMenuOpen && (
           <div className="lg:hidden mt-3 pt-3 border-t border-slate-100 flex flex-col gap-4 text-[14px] font-semibold text-slate-700 animate-in fade-in duration-200">
-            <Link to="/" onClick={closeMobileMenu} className={`${getLinkClass("/")} py-1`}>Home</Link>
+            <Link to="/rental" onClick={closeMobileMenu} className={`${getLinkClass("/rental")} py-1`}>Rental</Link>
             <Link to="/buy" onClick={closeMobileMenu} className={`${getLinkClass("/buy")} py-1`}>Buy</Link>
             <Link to="/invest" onClick={closeMobileMenu} className={`${getLinkClass("/invest")} py-1`}>Invest</Link>
             
