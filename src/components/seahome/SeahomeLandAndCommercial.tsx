@@ -8,13 +8,13 @@ type Props = {
 
 const GOLD_BUY_BADGE = 'bg-amber-500 text-white';
 const GOLD_RENT_BADGE = 'bg-amber-500 text-white';
-const RED_TITLE = 'text-lg font-bold text-red-700 sm:text-xl';
+const BLUE_TITLE = 'text-lg font-bold text-sky-700 sm:text-xl';
 
 const LAND_FOR_SALE: CategoryBlock = {
   badge: 'Buy',
   badgeClass: GOLD_BUY_BADGE,
   title: 'Land for sale',
-  titleClass: RED_TITLE,
+  titleClass: BLUE_TITLE,
   topLinkLabel: 'To land investment top',
   topPath: '/buy-properties',
   large: [
@@ -79,7 +79,7 @@ const RENTAL_STORE_PLUS: CategoryBlock = {
   badge: 'Rent',
   badgeClass: GOLD_RENT_BADGE,
   title: 'Rental store plus',
-  titleClass: RED_TITLE,
+  titleClass: BLUE_TITLE,
   topLinkLabel: 'To commercial rent top',
   topPath: '/commercial-properties',
   centerSmallRow: true,

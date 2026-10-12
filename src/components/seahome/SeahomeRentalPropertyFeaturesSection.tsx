@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import type { PropertyFeatures } from './seahomeRentalPropertyDetailData';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 const TAG_ICONS: Record<string, LucideIcon> = {
   'sep-bath': Bath,

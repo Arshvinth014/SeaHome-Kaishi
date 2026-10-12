@@ -9,7 +9,7 @@ import {
 import type { NearStationMarker } from './seahomeRentalSurroundingsMapStations';
 import { createBaseLayerGroup } from './seahomeRentalMapTiles';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 type Props = {
   latitude: number;

@@ -34,8 +34,8 @@ import {
 } from '../components/seahome/seahomeRentalStationResultsData';
 import { RENTAL_REGIONS } from '../components/seahome/seahomeRentalData';
 
-const CRIMSON = '#c80032';
-const PINK_BORDER = '#e8b4bc';
+const CRIMSON = '#0284c7';
+const PINK_BORDER = '#bae6fd';
 
 type LocationState = {
   prefectureSlug?: string;
@@ -190,7 +190,7 @@ const SeahomeRentalStationResultsPage: React.FC = () => {
                 onClick={() =>
                   navigate(rentalLineDetailPath(locationSlug, line.id), { state: lineDetailState })
                 }
-                className="flex items-center justify-center gap-2 border-2 bg-white px-3 py-3 text-sm font-bold transition hover:bg-[#fff5f6]"
+                className="flex items-center justify-center gap-2 border-2 bg-white px-3 py-3 text-sm font-bold transition hover:bg-sky-50"
                 style={{ borderColor: PINK_BORDER, color: CRIMSON }}
               >
                 <Train className="h-5 w-5 shrink-0" strokeWidth={2} />
@@ -204,7 +204,7 @@ const SeahomeRentalStationResultsPage: React.FC = () => {
                     state: { ...lineDetailState, focusStep: 2 },
                   })
                 }
-                className="flex items-center justify-center gap-2 border-2 bg-white px-3 py-3 text-sm font-bold transition hover:bg-[#fff5f6]"
+                className="flex items-center justify-center gap-2 border-2 bg-white px-3 py-3 text-sm font-bold transition hover:bg-sky-50"
                 style={{ borderColor: PINK_BORDER, color: CRIMSON }}
               >
                 <Search className="h-5 w-5 shrink-0" strokeWidth={2} />
@@ -226,7 +226,7 @@ const SeahomeRentalStationResultsPage: React.FC = () => {
                     className="border px-4 py-2 text-xs font-bold transition sm:text-sm"
                     style={{
                       borderColor: PINK_BORDER,
-                      backgroundColor: occupancy === opt.id ? '#fff0f2' : 'white',
+                      backgroundColor: occupancy === opt.id ? '#f0f9ff' : 'white',
                       color: occupancy === opt.id ? CRIMSON : '#374151',
                     }}
                   >
@@ -269,7 +269,7 @@ const SeahomeRentalStationResultsPage: React.FC = () => {
             </div>
 
             {showMoreCriteria ? (
-              <div className="border-t border-gray-200 bg-[#fffaf9] px-4 py-3 text-xs text-gray-600 sm:px-5">
+              <div className="border-t border-gray-200 bg-sky-50/60 px-4 py-3 text-xs text-gray-600 sm:px-5">
                 Additional filters from your previous search are applied. Use &quot;Refine
                 conditions&quot; to change rent, layout, and detailed preferences.
               </div>

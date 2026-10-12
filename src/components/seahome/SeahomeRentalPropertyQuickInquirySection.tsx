@@ -4,7 +4,7 @@ import { ChevronRight, ExternalLink } from 'lucide-react';
 const HEADER_YELLOW = '#f5c842';
 const BLUE = '#0088cc';
 const ORANGE = '#f38100';
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 const LABEL_BG = '#f5f0e6';
 
 const STEPS = [

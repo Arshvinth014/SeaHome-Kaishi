@@ -5,7 +5,7 @@ import type { RentalPropertyCard } from './SeahomeRentalPropertyCarousel';
 import type { RentalRecommendedListingCard } from './seahomeRentalPropertyRelatedListingsData';
 import { RENTAL_PROPERTY_DISCLAIMERS } from './seahomeRentalPropertyRelatedListingsData';
 
-const CRIMSON = '#c80032';
+const CRIMSON = '#0284c7';
 const SCROLL_STEP = 280;
 
 type Props = {
@@ -78,7 +78,7 @@ function AgencyListingsCarousel({
           {cards.map((card) => (
             <article key={card.id} role="listitem" className="w-[min(42vw,168px)] shrink-0 sm:w-[152px]">
               <Link to={propertyDetailPath(card.id)} className="group flex w-full flex-col">
-                <p className="mb-1 text-[10px] font-bold leading-tight text-[#c80032] sm:text-[11px]">
+                <p className="mb-1 text-[10px] font-bold leading-tight text-[#0284c7] sm:text-[11px]">
                   {card.category}
                 </p>
                 <div className="overflow-hidden border border-gray-200 bg-white">
@@ -138,7 +138,7 @@ function RecommendedListingsGrid({
               className="group flex h-full flex-col border border-gray-200 bg-white transition hover:shadow-sm"
             >
               <div className="flex items-center gap-1 px-2 pt-2">
-                <p className="text-[10px] font-bold text-[#c80032] sm:text-[11px]">{card.category}</p>
+                <p className="text-[10px] font-bold text-[#0284c7] sm:text-[11px]">{card.category}</p>
                 {card.isNew ? (
                   <span className="rounded-sm bg-[#f5a623] px-1 py-px text-[9px] font-bold text-white">NEW</span>
                 ) : null}

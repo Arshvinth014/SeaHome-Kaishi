@@ -19,7 +19,7 @@ import {
 } from '../components/seahome/seahomeRentalLineStations';
 import { RENTAL_REGIONS } from '../components/seahome/seahomeRentalData';
 
-const CRIMSON = '#c80032';
+const CRIMSON = '#0284c7';
 const BEIGE = '#f5f0e6';
 const INITIAL_STATION_VISIBLE = 18;
 
@@ -245,7 +245,7 @@ const SeahomeRentalLineDetailPage: React.FC = () => {
                   type="checkbox"
                   checked={lineChecked || allSelected}
                   onChange={toggleLineAll}
-                  className="h-4 w-4 accent-[#c80032]"
+                  className="h-4 w-4 accent-[#0284c7]"
                 />
                 <span className="text-sm font-bold text-[#4a4038]">{line.name}</span>
               </label>
@@ -266,7 +266,7 @@ const SeahomeRentalLineDetailPage: React.FC = () => {
                     id={`st-${station.id}`}
                     checked={selectedStationIds.includes(station.id)}
                     onChange={() => toggleStation(station.id)}
-                    className="h-4 w-4 shrink-0 accent-[#c80032]"
+                    className="h-4 w-4 shrink-0 accent-[#0284c7]"
                   />
                   <label
                     htmlFor={`st-${station.id}`}

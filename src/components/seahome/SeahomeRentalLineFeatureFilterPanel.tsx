@@ -81,7 +81,7 @@ const SeahomeRentalLineFeatureFilterPanel: React.FC<Props> = ({ filters, onChang
             type="checkbox"
             checked={filters.appealRecommended}
             onChange={(e) => patch({ appealRecommended: e.target.checked })}
-            className="h-3.5 w-3.5 shrink-0 accent-[#c80032] sm:h-4 sm:w-4"
+            className="h-3.5 w-3.5 shrink-0 accent-[#0284c7] sm:h-4 sm:w-4"
           />
           <span className="text-[11px] text-gray-800 sm:text-xs">
             With &quot;Recommended&quot; comment

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ChevronRight, Home } from 'lucide-react';
 import type { PropertyListingCompanyProfile } from './seahomeRentalListingCompanyData';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 const BRAND_BLUE = '#005bac';
 
 type Props = {
@@ -81,7 +81,7 @@ const SeahomeRentalListingCompanyFooterSection: React.FC<Props> = ({
             href={faqAnswersPath}
             className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-sky-700 underline sm:text-xs"
           >
-            <ChevronRight className="h-3.5 w-3.5 text-[#c80032]" strokeWidth={2.5} />
+            <ChevronRight className="h-3.5 w-3.5 text-[#0284c7]" strokeWidth={2.5} />
             See answers to frequently asked questions
           </a>
         </p>

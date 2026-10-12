@@ -32,7 +32,7 @@ function RadioGroup({
             name={name}
             checked={value === opt.value}
             onChange={() => onChange(opt.value)}
-            className="h-3.5 w-3.5 accent-[#c80032] sm:h-4 sm:w-4"
+            className="h-3.5 w-3.5 accent-[#0284c7] sm:h-4 sm:w-4"
           />
           <span className="text-[11px] text-gray-800 sm:text-xs">{opt.label}</span>
         </label>
@@ -131,7 +131,7 @@ const SeahomeRentalLineFilterPanel: React.FC<Props> = ({ filters, onChange }) =>
                 name="building-age"
                 checked={filters.buildingAge === opt.value}
                 onChange={() => patch({ buildingAge: opt.value })}
-                className="h-3.5 w-3.5 accent-[#c80032] sm:h-4 sm:w-4"
+                className="h-3.5 w-3.5 accent-[#0284c7] sm:h-4 sm:w-4"
               />
               <span className="text-[11px] text-gray-800 sm:text-xs">{opt.label}</span>
             </label>
@@ -149,7 +149,7 @@ const SeahomeRentalLineFilterPanel: React.FC<Props> = ({ filters, onChange }) =>
                 onChange={() =>
                   patch({ surroundings: toggleInList(filters.surroundings, opt.id) })
                 }
-                className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-[#c80032] sm:h-4 sm:w-4"
+                className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-[#0284c7] sm:h-4 sm:w-4"
               />
               <span className="text-[11px] leading-snug text-gray-800 sm:text-xs">{opt.label}</span>
             </label>

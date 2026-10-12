@@ -42,7 +42,7 @@ import SeahomeRentalPropertySurroundingsMapSection from '../components/seahome/S
 import SeahomeRentalListingCompanySection from '../components/seahome/SeahomeRentalListingCompanySection';
 import SeahomeRentalListingCompanyFooterSection from '../components/seahome/SeahomeRentalListingCompanyFooterSection';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 const THUMB_PAGE_SIZE = 9;
 
@@ -137,7 +137,7 @@ function PropertyGallery({
                   <button
                     type="button"
                     onClick={() => setActiveIndex(globalIndex)}
-                    className={`block w-full border-2 p-0 ${isActive ? 'border-[#c80032]' : 'border-transparent'}`}
+                    className={`block w-full border-2 p-0 ${isActive ? 'border-[#0284c7]' : 'border-transparent'}`}
                   >
                     <img
                       src={img.url}
@@ -165,7 +165,7 @@ function PropertyGallery({
                   key={i}
                   type="button"
                   onClick={() => setThumbPage(i)}
-                  className={`h-2 w-2 rounded-full ${i === thumbPage ? 'bg-[#c80032]' : 'bg-gray-300'}`}
+                  className={`h-2 w-2 rounded-full ${i === thumbPage ? 'bg-[#0284c7]' : 'bg-gray-300'}`}
                   aria-label={`Thumbnail page ${i + 1}`}
                 />
               ))}
@@ -295,7 +295,7 @@ const SeahomeRentalPropertyDetailPage: React.FC = () => {
                 key={item.id}
                 type="button"
                 onClick={() => scrollTo(item.id === 'top' ? 'top' : item.id)}
-                className="block w-full border-b border-gray-200 px-1 py-2 text-[9px] font-bold leading-tight text-gray-700 transition hover:bg-[#fff5f6] hover:text-[#c80032] last:border-b-0"
+                className="block w-full border-b border-gray-200 px-1 py-2 text-[9px] font-bold leading-tight text-gray-700 transition hover:bg-sky-50 hover:text-[#0284c7] last:border-b-0"
               >
                 {item.label}
               </button>

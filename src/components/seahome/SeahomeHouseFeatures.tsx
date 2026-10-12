@@ -10,7 +10,7 @@ type Props = {
 };
 
 const BUY_BADGE = 'bg-amber-600 text-white';
-const BUY_TITLE_CLASS = 'text-lg font-bold text-red-700 sm:text-xl';
+const BUY_TITLE_CLASS = 'text-lg font-bold text-sky-700 sm:text-xl';
 const TOP_LINK = 'To special feature top';
 
 const NEW_DETACHED_HOUSES: CategoryBlock = {

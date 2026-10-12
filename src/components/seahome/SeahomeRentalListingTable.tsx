@@ -5,7 +5,7 @@ import {
   type StationResultListing,
 } from './seahomeRentalStationResultsData';
 
-const CRIMSON = '#c80032';
+const CRIMSON = '#0284c7';
 const ROW_BG = '#fdfdf0';
 
 function FeatureTag({ label, variant }: { label: string; variant: 'gray' | 'blue' }) {
@@ -60,7 +60,7 @@ export function SeahomeRentalListingRow({ listing, checked, onToggle, detailHref
             type="checkbox"
             checked={checked}
             onChange={onToggle}
-            className="h-4 w-4 accent-[#c80032]"
+            className="h-4 w-4 accent-[#0284c7]"
             aria-label={`Select room on ${listing.floor}`}
           />
           <div className="relative w-14 shrink-0 sm:w-16">
@@ -103,7 +103,7 @@ export function SeahomeRentalListingRow({ listing, checked, onToggle, detailHref
             </div>
             <button
               type="button"
-              className="flex justify-center p-1 text-gray-400 transition hover:text-[#c80032]"
+              className="flex justify-center p-1 text-gray-400 transition hover:text-[#0284c7]"
               aria-label="Add to favorites"
             >
               <Heart className="h-5 w-5" strokeWidth={1.75} />

@@ -2,7 +2,7 @@ import React from 'react';
 import { MapPin, Smartphone } from 'lucide-react';
 import type { PropertyListingCompanyProfile } from './seahomeRentalListingCompanyData';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 const BRAND_BLUE = '#005bac';
 
 type Props = {

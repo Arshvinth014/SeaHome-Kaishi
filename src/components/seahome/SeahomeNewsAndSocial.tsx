@@ -179,8 +179,8 @@ const SeahomeNewsAndSocial: React.FC<Props> = ({ onNavigate, containerClass }) =
             {/* Spotlight */}
             <div className="rounded-xl border border-sky-100/90 bg-white/95 p-4.5 shadow-xs transition-all duration-300 hover:border-sky-300 hover:shadow-md">
               <div className="mb-3 flex items-center gap-2">
-                <DoorOpen className="h-5 w-5 text-red-600 animate-pulse" aria-hidden />
-                <h2 className="text-base font-extrabold text-red-700">Door to tomorrow</h2>
+                <DoorOpen className="h-5 w-5 text-sky-600 animate-pulse" aria-hidden />
+                <h2 className="text-base font-extrabold text-sky-900">Door to tomorrow</h2>
               </div>
               <div className="flex gap-3">
                 <div

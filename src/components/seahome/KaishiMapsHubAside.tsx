@@ -69,9 +69,9 @@ const KaishiMapsHubAside: React.FC<Props> = ({
             type="checkbox"
             checked={showListings}
             onChange={(e) => onShowListingsChange(e.target.checked)}
-            className="h-3.5 w-3.5 accent-[#b3002d]"
+            className="h-3.5 w-3.5 accent-[#0284c7]"
           />
-          <Building2 className="h-4 w-4 text-[#b3002d]" strokeWidth={2.25} />
+          <Building2 className="h-4 w-4 text-[#0284c7]" strokeWidth={2.25} />
           Rental apartments ({listings.length})
         </label>
         <ul className="mt-2 max-h-[min(28vh,200px)] space-y-1.5 overflow-y-auto lg:max-h-[220px]">
@@ -86,7 +86,7 @@ const KaishiMapsHubAside: React.FC<Props> = ({
                 <br />
                 <span className="text-[10px] text-gray-600">{listing.stationName} Station</span>
                 <br />
-                <span className="font-semibold text-[#b3002d]">{formatRent(listing.rentYen)}</span>
+                <span className="font-semibold text-[#0284c7]">{formatRent(listing.rentYen)}</span>
               </Link>
             </li>
           ))}

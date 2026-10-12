@@ -8,7 +8,7 @@ import type { PropertySurroundingsMap } from './seahomeRentalSurroundingsMapData
 import { buildKaishiMapsPlacePath, type RentalListingMapContext } from './kaishiMapsPlaceId';
 import { useRentalSurroundingsMapState } from './useRentalSurroundingsMapState';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 type Props = {
   sectionTitle: string;

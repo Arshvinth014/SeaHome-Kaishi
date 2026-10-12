@@ -1,8 +1,8 @@
-﻿import React from 'react';
+import React from 'react';
 import { Heart } from 'lucide-react';
 import type { PropertyOtherInfo } from './seahomeRentalPropertyDetailData';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 function InfoPair({ label, value }: { label: string; value: string }) {
   return (

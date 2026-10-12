@@ -8,7 +8,7 @@ import {
 } from './seahomeRentalPropertyDetailData';
 import { formatYen } from './seahomeRentalStationResultsData';
 
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 const SKY_BTN = '#0088cc';
 
 type Props = {

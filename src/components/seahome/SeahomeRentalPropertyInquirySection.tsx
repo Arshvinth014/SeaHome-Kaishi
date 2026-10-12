@@ -6,7 +6,7 @@ const ORANGE = '#f38100';
 const BLUE = '#4a90e2';
 const HEADER_BG = '#c4a574';
 const PANEL_BG = '#faf6ee';
-const CRIMSON = '#b3002d';
+const CRIMSON = '#0284c7';
 
 const ICON_CLASS = 'h-6 w-6 sm:h-7 sm:w-7';
 

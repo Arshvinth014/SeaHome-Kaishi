@@ -3,7 +3,7 @@ import { Info } from 'lucide-react';
 
 export const FILTER_SIDEBAR_BG = '#f5f0e6';
 export const FILTER_LABEL_COLOR = '#5c4a3a';
-export const FILTER_CRIMSON = '#c80032';
+export const FILTER_CRIMSON = '#0284c7';
 
 type FilterRowProps = {
   label: string;
@@ -57,7 +57,7 @@ export function CheckboxGrid({ options, selected, onChange }: CheckboxGroupProps
               type="checkbox"
               checked={selected.includes(id)}
               onChange={() => onChange(id)}
-              className="h-3.5 w-3.5 shrink-0 accent-[#c80032] sm:h-4 sm:w-4"
+              className="h-3.5 w-3.5 shrink-0 accent-[#0284c7] sm:h-4 sm:w-4"
             />
             <span className="text-[11px] text-gray-800 sm:text-xs">{label}</span>
           </label>
@@ -84,7 +84,7 @@ export function RadioGrid({ name, options, value, onChange }: RadioGridProps) {
             name={name}
             checked={value === opt.value}
             onChange={() => onChange(opt.value)}
-            className="h-3.5 w-3.5 accent-[#c80032] sm:h-4 sm:w-4"
+            className="h-3.5 w-3.5 accent-[#0284c7] sm:h-4 sm:w-4"
           />
           <span className="text-[11px] text-gray-800 sm:text-xs">{opt.label}</span>
         </label>
@@ -110,7 +110,7 @@ export function CheckboxGroup({
               type="checkbox"
               checked={selected.includes(id)}
               onChange={() => onChange(id)}
-              className="h-3.5 w-3.5 shrink-0 accent-[#c80032] sm:h-4 sm:w-4"
+              className="h-3.5 w-3.5 shrink-0 accent-[#0284c7] sm:h-4 sm:w-4"
             />
             <span className="text-[11px] text-gray-800 sm:text-xs">{label}</span>
           </label>
