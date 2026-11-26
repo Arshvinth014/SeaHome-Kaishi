@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
     ChevronLeft,
     ChevronRight,
@@ -148,9 +149,9 @@ function JapanHotelsPage() {
                 <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10 2xl:px-16 pt-16 pb-24 lg:pb-28 max-w-[1400px] mx-auto z-10 relative space-y-3">
 
                     <div className="text-[11px] font-bold text-slate-300 flex flex-wrap items-center gap-1.5">
-                        <span className="hover:text-white cursor-pointer transition-colors">
+                        <Link to="/seahome-real-estates" className="hover:text-white cursor-pointer transition-colors">
                             Home
-                        </span>
+                        </Link>
 
                         <ChevronRight className="w-3 h-3 text-slate-500" />
 

@@ -48,7 +48,7 @@ const NAV_MENUS: NavMenu[] = [
     label: 'Bookings',
     icon: CalendarCheck,
     items: [
-      { label: 'Schedule a property viewing', path: '/seahome-real-estates/rental' },
+      { label: 'Hotel Bookings', path: '/seahome-real-estates/JapanHotelsPage' },
       { label: 'Short-term & monthly stays', path: '/seahome-real-estates/rental' },
       { label: 'Rental application support', path: '/seahome-real-estates/rental' },
       { label: 'Purchase consultation', path: '/seahome-real-estates' },
@@ -105,14 +105,16 @@ const SeahomeNavbar: React.FC = () => {
             to="/seahome-real-estates"
             className="flex items-center gap-3 group"
           >
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-600 to-sky-900 text-white shadow-md shadow-sky-500/25 transition-transform group-hover:scale-105">
-              <Building2 className="h-5 w-5" />
-            </div>
+            <img
+              src="/Sora.png"
+              alt="Sora - Seahome Japan Rentals"
+              className="h-11 w-11 sm:h-12 sm:w-12 shrink-0 object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105"
+            />
             <div className="min-w-0 leading-tight">
-              <h1 className="truncate text-base font-bold bg-gradient-to-r from-sky-700 to-sky-900 bg-clip-text text-transparent sm:text-lg">
+              <h1 className="truncate text-base font-extrabold bg-gradient-to-r from-sky-700 via-sky-800 to-blue-950 bg-clip-text text-transparent sm:text-lg tracking-tight">
                 Seahome Japan Rentals
               </h1>
-              <p className="hidden truncate text-xs font-medium text-gray-500 sm:block">
+              <p className="hidden truncate text-xs font-semibold text-gray-500 sm:block">
                 Properties.Buy.Sell.Lend.Bookings with Kaishi
               </p>
             </div>

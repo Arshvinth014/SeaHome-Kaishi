@@ -21,7 +21,7 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
       <div className="flex justify-between items-end pb-2.5 px-1 relative">
         {/* Breadcrumb Links */}
         <nav className="flex items-center space-x-1.5 text-xs md:text-sm text-slate-500 z-10 font-medium">
-          <Link to="/" className="text-sky-700 hover:underline transition-colors font-semibold">
+          <Link to="/seahome-real-estates" className="text-sky-700 hover:underline transition-colors font-semibold">
             Real Estate & Housing Top
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />

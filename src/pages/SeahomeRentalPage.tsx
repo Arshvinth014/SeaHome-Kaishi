@@ -321,7 +321,7 @@ const SeahomeRentalPage: React.FC = () => {
       <div className="bg-white border-b border-sky-100 py-2.5 px-4 text-xs font-medium text-slate-500 shadow-xs">
         <div className={`${HUB_CONTAINER} flex flex-wrap items-center justify-between`}>
           <div className="flex items-center gap-1.5">
-            <Link to="/" className="hover:text-sky-700 transition-colors">
+            <Link to="/seahome-real-estates" className="hover:text-sky-700 transition-colors">
               Real Estate & Housing Top
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />

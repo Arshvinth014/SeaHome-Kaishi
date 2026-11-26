@@ -245,6 +245,10 @@ const SeahomeRentalPropertyDetailPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-white pb-16 text-gray-900">
       <nav className={`border-b border-gray-200 py-2 text-[11px] text-gray-600 sm:text-xs ${HUB_CONTAINER}`}>
+        <Link to="/seahome-real-estates" className="hover:text-sky-700">
+          Real Estate & Housing Top
+        </Link>
+        <span className="mx-1">›</span>
         <Link to="/seahome-real-estates/rental" className="hover:text-sky-700">
           Rental
         </Link>

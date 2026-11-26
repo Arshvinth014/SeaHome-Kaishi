@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 import {
     ChevronDown,
@@ -825,9 +826,9 @@ export default function JapanRyokanOnsenPage() {
                         "
                     >
 
-                        <span>
+                        <Link to="/seahome-real-estates" className="hover:text-white cursor-pointer transition-colors">
                             Home
-                        </span>
+                        </Link>
 
                         <ChevronRight
                             size={12}

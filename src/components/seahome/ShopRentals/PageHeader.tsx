@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ChevronRight, Building2, Store, Home } from 'lucide-react';
 
 interface PageHeaderProps {
@@ -12,13 +13,13 @@ export const PageHeader: React.FC<PageHeaderProps> = ({ totalListings = "72,710"
       <div className="flex justify-between items-end pb-2 px-1 relative">
         {/* Breadcrumb Links */}
         <nav className="flex items-center space-x-1.5 text-xs md:text-sm text-gray-600 z-10">
-          <a href="#" className="text-blue-600 hover:underline transition-colors font-normal">
+          <Link to="/seahome-real-estates" className="text-blue-600 hover:underline transition-colors font-normal">
             Real Estate & Housing Top
-          </a>
+          </Link>
           <ChevronRight className="w-3.5 h-3.5 text-gray-400 shrink-0" />
-          <a href="/seahome-real-estates" className="text-blue-600 hover:underline transition-colors font-normal">
+          <Link to="/seahome-real-estates/rental" className="text-blue-600 hover:underline transition-colors font-normal">
             Rental
-          </a>
+          </Link>
           <ChevronRight className="w-3.5 h-3.5 text-gray-400 shrink-0" />
           <span className="text-gray-800 font-medium">Store for Rent</span>
         </nav>
