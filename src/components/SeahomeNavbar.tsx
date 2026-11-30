@@ -2,14 +2,15 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   Building2,
-  Sofa,
   CalendarCheck,
   Users,
   ChevronDown,
   Menu,
   X,
+  BookOpen,
   type LucideIcon,
 } from 'lucide-react';
+import SeahomeNavbarSearch from './seahome/SeahomeNavbarSearch';
 
 type MenuItem = { label: string; path: string };
 
@@ -32,17 +33,17 @@ const NAV_MENUS: NavMenu[] = [
       { label: 'Commercial properties', path: '/seahome-real-estates' },
     ],
   },
-  {
-    id: 'furniture',
-    label: 'Furniture',
-    icon: Sofa,
-    items: [
-      { label: 'Browse furniture catalog', path: '/seahome-real-estates' },
-      { label: 'Home staging packages', path: '/seahome-real-estates' },
-      { label: 'Appliances & essentials', path: '/seahome-real-estates' },
-      { label: 'Moving & delivery support', path: '/seahome-real-estates' },
-    ],
-  },
+  // {
+  //   id: 'furniture',
+  //   label: 'Furniture',
+  //   icon: Sofa,
+  //   items: [
+  //     { label: 'Browse furniture catalog', path: '/seahome-real-estates' },
+  //     { label: 'Home staging packages', path: '/seahome-real-estates' },
+  //     { label: 'Appliances & essentials', path: '/seahome-real-estates' },
+  //     { label: 'Moving & delivery support', path: '/seahome-real-estates' },
+  //   ],
+  // },
   {
     id: 'bookings',
     label: 'Bookings',
@@ -123,6 +124,19 @@ const SeahomeNavbar: React.FC = () => {
 
         {/* Right Section: Navigation Menu Items (Desktop) */}
         <div ref={navRef} className="hidden items-center gap-2 lg:flex">
+          {/* Popular Search Input - placed directly to the left of Properties */}
+          <SeahomeNavbarSearch onNavigate={() => setOpenId(null)} />
+
+          {/* Detail Tab - Navigates directly to the comprehensive Japanese Housing & Layout Guide */}
+          <Link
+            to="/seahome-real-estates/details"
+            onClick={() => setOpenId(null)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-sky-200/90 bg-sky-50 px-3 py-1.5 text-xs font-semibold text-sky-950 transition hover:border-sky-300 hover:bg-sky-100 sm:text-sm"
+          >
+            <BookOpen className="h-4 w-4 shrink-0 text-sky-700" />
+            <span className="whitespace-nowrap">Detail</span>
+          </Link>
+
           {NAV_MENUS.map((menu) => {
             const Icon = menu.icon;
             const isOpen = openId === menu.id;
@@ -175,7 +189,27 @@ const SeahomeNavbar: React.FC = () => {
 
       {/* Mobile Drawer Navigation */}
       {mobileOpen && (
-        <div className="border-t border-gray-200 bg-white px-4 pt-2 pb-4 space-y-2 lg:hidden">
+        <div className="border-t border-gray-200 bg-white px-4 pt-3 pb-4 space-y-3 lg:hidden">
+          {/* Mobile Popular Search Input */}
+          <div className="pb-1">
+            <SeahomeNavbarSearch onNavigate={() => setMobileOpen(false)} isMobile />
+          </div>
+
+          {/* Mobile Detail Guide Tab */}
+          <Link
+            to="/seahome-real-estates/details"
+            onClick={() => setMobileOpen(false)}
+            className="flex w-full items-center justify-between rounded-lg border border-sky-200 bg-sky-50 px-4 py-2.5 text-sm font-semibold text-sky-950 transition hover:bg-sky-100"
+          >
+            <span className="inline-flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-sky-700" />
+              Detail (1DK, 2DK & Housing Guide)
+            </span>
+            <span className="text-xs font-extrabold text-sky-700 bg-white px-2 py-0.5 rounded-md border border-sky-200">
+              Guide
+            </span>
+          </Link>
+
           {NAV_MENUS.map((menu) => {
             const Icon = menu.icon;
             const isOpen = openId === menu.id;
