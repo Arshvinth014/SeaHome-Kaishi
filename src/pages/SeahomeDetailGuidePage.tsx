@@ -64,7 +64,7 @@ const APARTMENT_LAYOUTS: LayoutDetail[] = [
     kitchenType: 'Open kitchenette within main living area (no partition wall)',
     averageRent: '¥55,000 – ¥85,000 / month',
     image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&auto=format&fit=crop&q=80',
-    floorPlanImage: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&auto=format&fit=crop&q=80',
+    floorPlanImage: '/1R.PNG',
     roomSummary: 'Single Open Studio Room (Kitchen inside main living space)',
     badge: 'Budget Friendly',
     summary:
@@ -94,7 +94,7 @@ const APARTMENT_LAYOUTS: LayoutDetail[] = [
     kitchenType: 'Kitchen located in entrance hallway, partitioned by an interior door',
     averageRent: '¥75,000 – ¥115,000 / month',
     image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&auto=format&fit=crop&q=80',
-    floorPlanImage: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&auto=format&fit=crop&q=80',
+    floorPlanImage: '/1K.PNG',
     roomSummary: '1 Bedroom + Separated Kitchen Hallway (Door partition)',
     badge: 'Most Popular for Singles',
     summary:
@@ -214,7 +214,7 @@ const APARTMENT_LAYOUTS: LayoutDetail[] = [
     kitchenType: 'Full-size family kitchen (3-burner gas/IH stove, dishwasher, counter bar)',
     averageRent: '¥170,000 – ¥320,000 / month',
     image: 'https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=800&auto=format&fit=crop&q=80',
-    floorPlanImage: 'https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=800&auto=format&fit=crop&q=80',
+    floorPlanImage: '/2LDK.PNG',
     roomSummary: '2 Bedrooms + Living/Dining/Kitchen (10+ Tatami Mats)',
     badge: 'Modern Family Standard',
     summary:
@@ -244,7 +244,7 @@ const APARTMENT_LAYOUTS: LayoutDetail[] = [
     kitchenType: 'Gourmet kitchen with island, pantry, dishwasher & dual sinks',
     averageRent: '¥240,000 – ¥550,000+ / month',
     image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&auto=format&fit=crop&q=80',
-    floorPlanImage: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&auto=format&fit=crop&q=80',
+    floorPlanImage: '/3DLK.PNG',
     roomSummary: '3 or 4 Bedrooms + Large Living/Dining/Kitchen',
     badge: 'Executive & Family',
     summary:
@@ -557,9 +557,9 @@ export const SeahomeDetailGuidePage: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Quick 3-Pill Switcher inside Hero */}
-                <div className="grid grid-cols-3 gap-1.5 p-1 bg-black/30 rounded-xl border border-white/10 text-xs font-extrabold text-center">
-                  {(['1DK', '2DK', '1LDK'] as const).map((code) => {
+                {/* Quick Multi-Layout Blueprint Switcher inside Hero */}
+                <div className="grid grid-cols-4 sm:grid-cols-7 gap-1.5 p-1 bg-black/35 rounded-xl border border-white/15 text-xs font-extrabold text-center">
+                  {(['1R', '1K', '1DK', '1LDK', '2DK', '2LDK', '3LDK+'] as const).map((code) => {
                     const isSelected = selectedLayoutCode === code;
                     return (
                       <button
@@ -567,11 +567,11 @@ export const SeahomeDetailGuidePage: React.FC = () => {
                         type="button"
                         onClick={() => setSelectedLayoutCode(code)}
                         className={`py-2 rounded-lg transition-all ${isSelected
-                          ? 'bg-sky-500 text-white shadow-md font-black'
+                          ? 'bg-sky-500 text-white shadow-md font-black ring-1 ring-white/30'
                           : 'text-sky-200 hover:text-white hover:bg-white/10'
                           }`}
                       >
-                        {code} Blueprint
+                        {code}
                       </button>
                     );
                   })}
@@ -785,8 +785,8 @@ export const SeahomeDetailGuidePage: React.FC = () => {
           </span>
         </div>
 
-        {/* Interactive Layout Selection Tabs */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2.5">
+        {/* Interactive Layout Selection Tabs with Blueprint Visuals */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3">
           {displayedLayouts.map((layout) => {
             const isSelected = selectedLayoutCode === layout.code;
             return (
@@ -794,20 +794,41 @@ export const SeahomeDetailGuidePage: React.FC = () => {
                 key={layout.code}
                 type="button"
                 onClick={() => setSelectedLayoutCode(layout.code)}
-                className={`flex flex-col items-center justify-center p-3.5 rounded-2xl border text-center transition-all ${isSelected
-                  ? 'border-sky-600 bg-sky-50 shadow-md ring-2 ring-sky-400'
-                  : 'border-slate-300 bg-white hover:border-sky-400 hover:bg-slate-50'
+                className={`group flex flex-col justify-between p-3 rounded-2xl border text-left transition-all duration-200 hover:-translate-y-1 hover:shadow-lg ${isSelected
+                  ? 'border-sky-600 bg-gradient-to-b from-sky-50 to-white shadow-md ring-2 ring-sky-500/80'
+                  : 'border-slate-300 bg-white hover:border-sky-400 hover:bg-slate-50 shadow-2xs'
                   }`}
               >
-                <span className={`text-lg sm:text-xl font-black ${isSelected ? 'text-sky-800' : 'text-slate-950'}`}>
-                  {layout.code}
-                </span>
-                <span className="text-xs font-bold text-slate-700 truncate max-w-full">
-                  {layout.name.split('(')[0]}
-                </span>
-                <span className="mt-1.5 text-[11px] font-black px-2 py-0.5 rounded-full bg-slate-100 text-slate-800">
-                  {layout.sizeRange.split('(')[0]}
-                </span>
+                {/* Header row: Code & Badge */}
+                <div className="w-full flex items-center justify-between pb-1.5 border-b border-slate-100">
+                  <span className={`text-base sm:text-lg font-black tracking-tight ${isSelected ? 'text-sky-700' : 'text-slate-950'}`}>
+                    {layout.code}
+                  </span>
+                  <span className={`text-[10px] font-black px-2 py-0.5 rounded-full ${isSelected ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-700'}`}>
+                    {layout.code === '3LDK+' ? '3DLK+' : layout.code === '2LDK' ? '2DLK' : layout.code}
+                  </span>
+                </div>
+
+                {/* Blueprint Image Preview Thumbnail */}
+                <div className="my-2.5 h-24 w-full flex items-center justify-center bg-[#fbfaf8] rounded-xl border border-slate-200/90 p-1.5 overflow-hidden group-hover:border-sky-300 transition-colors">
+                  <img
+                    src={layout.floorPlanImage}
+                    alt={`${layout.code} architectural floor plan`}
+                    className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+
+                {/* Footer specs */}
+                <div className="w-full pt-1 space-y-1">
+                  <span className="text-xs font-bold text-slate-900 truncate block">
+                    {layout.name.split('(')[0]}
+                  </span>
+                  <div className="flex items-center justify-between text-[11px] text-slate-600 font-semibold">
+                    <span className="truncate">{layout.sizeRange.split('(')[0]}</span>
+                    <span className="text-sky-700 font-black shrink-0">Plan</span>
+                  </div>
+                </div>
               </button>
             );
           })}
