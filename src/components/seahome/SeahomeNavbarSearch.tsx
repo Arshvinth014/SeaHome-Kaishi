@@ -18,6 +18,7 @@ import {
   TrendingUp,
   BookOpen,
   Compass,
+  Newspaper,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -264,6 +265,27 @@ export const SEARCHABLE_ITEMS: SearchItem[] = [
     keywords: ['tools', 'calculator', 'moving', 'checklist', 'costs', 'guide', 'mortgage'],
     subtitle: 'Interactive leasing guides & initial cost calculator',
     icon: SlidersHorizontal,
+  },
+  {
+    id: 'japan-news',
+    title: 'Japan News & Kaishi Seahome Updates',
+    category: 'Guide',
+    path: '/seahome-real-estates/news',
+    keywords: [
+      'news',
+      'japan news',
+      'updates',
+      'articles',
+      'market report',
+      'rent trends',
+      'announcements',
+      'kaishi news',
+      'seahome news',
+      'press',
+    ],
+    subtitle: 'Latest Japan real estate reports, rental insights & Kaishi Seahome news',
+    icon: Newspaper,
+    badge: 'News',
   },
 ];
 

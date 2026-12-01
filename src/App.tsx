@@ -39,6 +39,7 @@ import JapanVillasPage from './pages/JapanVillasPage';
 import JapanRyokanOnsenPage from './pages/JapanRyokanOnsenPage';
 import SeahomeDetailGuidePage from './pages/SeahomeDetailGuidePage';
 import JapanTravelJournalPage from './pages/JapanTravelJournalPage';
+import JapanNewsPage from './pages/JapanNewsPage';
 
 // SeaHome Net Public pages
 import { Navbar } from './layouts/Navbar';
@@ -112,6 +113,7 @@ function App() {
           <Route path="detail" element={<SeahomeDetailGuidePage />} />
           <Route path="travel" element={<JapanTravelJournalPage />} />
           <Route path="travel-journal" element={<JapanTravelJournalPage />} />
+          <Route path="news" element={<JapanNewsPage />} />
           <Route path="JapanHotelsPage" element={<JapanHotelsPage />} />
           <Route path="JapanVillasPage" element={<JapanVillasPage />} />
           <Route path="JapanRyokanOnsenPage" element={<JapanRyokanOnsenPage />} />

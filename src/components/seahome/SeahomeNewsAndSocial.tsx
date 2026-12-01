@@ -47,10 +47,10 @@ const PROMO_SLIDES: PromoSlide[] = [
 ];
 
 const DAILY_NEWS = [
-  { title: 'Spring move-in season: what international renters should know', path: '/blog' },
-  { title: 'Updated average rents in Tokyo 23 wards', path: '/blog' },
-  { title: 'How to read a Japanese lease contract (English summary)', path: '/blog' },
-  { title: 'Seahome × Kaishi Nihon student housing fair recap', path: '/blog' },
+  { title: 'Spring move-in season: what international renters should know', path: '/seahome-real-estates/news' },
+  { title: 'Updated average rents in Tokyo 23 wards', path: '/seahome-real-estates/news' },
+  { title: 'How to read a Japanese lease contract (English summary)', path: '/seahome-real-estates/news' },
+  { title: 'Seahome × Kaishi Nihon student housing fair recap', path: '/seahome-real-estates/news' },
 ];
 
 const SeahomeNewsAndSocial: React.FC<Props> = ({ onNavigate, containerClass }) => {
@@ -128,7 +128,7 @@ const SeahomeNewsAndSocial: React.FC<Props> = ({ onNavigate, containerClass }) =
                   <span>Updated {new Date().toISOString().slice(0, 10)}</span>
                   <button
                     type="button"
-                    onClick={() => onNavigate('/blog')}
+                    onClick={() => onNavigate('/seahome-real-estates/news')}
                     className="font-semibold text-sky-600 hover:text-sky-800 hover:underline"
                   >
                     View all news

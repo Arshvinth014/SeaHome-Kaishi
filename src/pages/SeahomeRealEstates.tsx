@@ -19,6 +19,7 @@ import {
   Landmark,
   MapPin,
   Maximize2,
+  Newspaper,
   Hotel,
   Palmtree,
   Search,
@@ -830,6 +831,7 @@ const SeahomeRealEstates: React.FC = () => {
             { label: 'Property Library', path: '/properties', icon: BookOpen },
             { label: 'Area Guides', path: '/blog', icon: BookOpen },
             { label: 'Mortgage Calculator', path: '/properties', icon: Calculator },
+            { label: 'Japan News', path: '/seahome-real-estates/news', icon: Newspaper },
           ].map(({ label, path, icon: Icon }) => (
             <li key={label}>
               <button
@@ -845,17 +847,41 @@ const SeahomeRealEstates: React.FC = () => {
         </ul>
       </nav>
 
-      {/* Centered Powered By Footer */}
-      <footer className="w-full py-6 text-center">
-        <p className="text-xs font-semibold text-slate-500">
-          Powered By{' '}
-          <Link
-            to="/"
-            className="font-bold text-slate-700 hover:text-sky-600 transition-colors"
-          >
-            Kaishi Nihon
-          </Link>
-        </p>
+      {/* Footer with Prominent News Tab & Centered Powered By Line */}
+      <footer className="w-full border-t border-sky-100 bg-gradient-to-b from-white to-sky-50/70 py-8 text-center">
+        <div className={`${HUB_CONTAINER} flex flex-col items-center gap-5`}>
+          {/* Visible Footer News Tab CTA */}
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              to="/seahome-real-estates/news"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-sky-600 via-sky-700 to-blue-800 px-5 py-2.5 text-sm font-extrabold text-white shadow-md shadow-sky-900/15 ring-1 ring-sky-400/40 transition-all duration-200 hover:-translate-y-0.5 hover:from-sky-500 hover:to-blue-700 hover:shadow-lg"
+            >
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-200 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-white" />
+              </span>
+              <Newspaper className="h-4 w-4 text-sky-100" aria-hidden />
+              <span>News</span>
+              <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-bold tracking-wide text-sky-50">
+                Japan Updates
+              </span>
+              <ArrowRight className="h-4 w-4 text-sky-200 transition-transform duration-200 group-hover:translate-x-1" aria-hidden />
+            </Link>
+          </div>
+
+          <div className="h-px w-full max-w-md bg-gradient-to-r from-transparent via-sky-200 to-transparent" />
+
+          {/* Centered Last Line */}
+          <p className="text-xs font-semibold text-slate-500">
+            Powered By{' '}
+            <Link
+              to="/"
+              className="font-bold text-slate-700 hover:text-sky-600 transition-colors"
+            >
+              Kaishi Nihon
+            </Link>
+          </p>
+        </div>
       </footer>
     </div>
   );
