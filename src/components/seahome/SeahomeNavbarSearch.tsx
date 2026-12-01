@@ -17,6 +17,7 @@ import {
   ArrowRight,
   TrendingUp,
   BookOpen,
+  Compass,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -47,7 +48,9 @@ export const SEARCHABLE_ITEMS: SearchItem[] = [
       '1k',
       '1ldk',
       '2ldk',
+      '2dlk',
       '3ldk',
+      '3dlk',
       'layout',
       'layouts',
       'floor plan',
@@ -163,6 +166,37 @@ export const SEARCHABLE_ITEMS: SearchItem[] = [
     icon: Sparkles,
     badge: 'Traditional',
   },
+  {
+    id: 'travel-journal',
+    title: 'Japan Travel Journal & Iconic Destinations',
+    category: 'Travel',
+    path: '/seahome-real-estates/travel',
+    keywords: [
+      'travel',
+      'journal',
+      'destinations',
+      'trip',
+      'tour',
+      'tourism',
+      'sightseeing',
+      'tokyo',
+      'kyoto',
+      'osaka',
+      'fuji',
+      'hakone',
+      'hokkaido',
+      'okinawa',
+      'nara',
+      'hiroshima',
+      'kanazawa',
+      'fukuoka',
+      'places',
+      'attractions',
+    ],
+    subtitle: 'Editorial travel guides, photo carousels & destination overviews across Japan',
+    icon: Compass,
+    badge: 'Journal',
+  },
   // Locations
   {
     id: 'loc-tokyo',
@@ -234,6 +268,7 @@ export const SEARCHABLE_ITEMS: SearchItem[] = [
 ];
 
 export const POPULAR_TAGS = [
+  { label: 'Travel in Japan', query: 'travel' },
   { label: '1DK & 2DK Guide', query: '1dk' },
   { label: 'Apartments in Tokyo', query: 'apartments' },
   { label: 'Offices in Shinjuku', query: 'office' },
@@ -364,7 +399,7 @@ export const SeahomeNavbarSearch: React.FC<SeahomeNavbarSearchProps> = ({
   return (
     <div
       ref={containerRef}
-      className={`relative ${isMobile ? 'w-full' : 'w-48 lg:w-56 xl:w-72'}`}
+      className={`relative ${isMobile ? 'w-full' : 'w-40 lg:w-44 xl:w-64 2xl:w-72'}`}
     >
       {/* Search Input Bar */}
       <div

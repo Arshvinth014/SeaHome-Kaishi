@@ -8,6 +8,7 @@ import {
   Menu,
   X,
   BookOpen,
+  Compass,
   type LucideIcon,
 } from 'lucide-react';
 import SeahomeNavbarSearch from './seahome/SeahomeNavbarSearch';
@@ -137,6 +138,16 @@ const SeahomeNavbar: React.FC = () => {
             <span className="whitespace-nowrap">Detail</span>
           </Link>
 
+          {/* Travel Tab - Japan Travel Journal & Destinations */}
+          <Link
+            to="/seahome-real-estates/travel"
+            onClick={() => setOpenId(null)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-sky-200/90 bg-sky-50 px-3 py-1.5 text-xs font-semibold text-sky-950 transition hover:border-sky-300 hover:bg-sky-100 sm:text-sm"
+          >
+            <Compass className="h-4 w-4 shrink-0 text-sky-700" />
+            <span className="whitespace-nowrap">Travel</span>
+          </Link>
+
           {NAV_MENUS.map((menu) => {
             const Icon = menu.icon;
             const isOpen = openId === menu.id;
@@ -207,6 +218,21 @@ const SeahomeNavbar: React.FC = () => {
             </span>
             <span className="text-xs font-extrabold text-sky-700 bg-white px-2 py-0.5 rounded-md border border-sky-200">
               Guide
+            </span>
+          </Link>
+
+          {/* Mobile Travel Journal Tab */}
+          <Link
+            to="/seahome-real-estates/travel"
+            onClick={() => setMobileOpen(false)}
+            className="flex w-full items-center justify-between rounded-lg border border-sky-200 bg-sky-50 px-4 py-2.5 text-sm font-semibold text-sky-950 transition hover:bg-sky-100"
+          >
+            <span className="inline-flex items-center gap-2">
+              <Compass className="h-4 w-4 text-sky-700" />
+              Travel in Japan (Journal & Destinations)
+            </span>
+            <span className="text-xs font-extrabold text-sky-700 bg-white px-2 py-0.5 rounded-md border border-sky-200">
+              Explore
             </span>
           </Link>
 
