@@ -40,6 +40,7 @@ import JapanRyokanOnsenPage from './pages/JapanRyokanOnsenPage';
 import SeahomeDetailGuidePage from './pages/SeahomeDetailGuidePage';
 import JapanTravelJournalPage from './pages/JapanTravelJournalPage';
 import JapanNewsPage from './pages/JapanNewsPage';
+import SeahomeManagementPage from './pages/SeahomeManagementPage';
 
 // SeaHome Net Public pages
 import { Navbar } from './layouts/Navbar';
@@ -94,6 +95,9 @@ function App() {
     <Router>
       <ScrollToTop />
       <Routes>
+        {/* Standalone Company Property Management Portal (Direct URL access; not linked on customer UI) */}
+        <Route path="seahome-management" element={<SeahomeManagementPage />} />
+
         <Route element={<PublicLayout />}>
           <Route index element={<HomePage />} />
           <Route path="home" element={<HomePage />} />
